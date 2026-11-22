@@ -11,7 +11,7 @@
 		"changelog:unrelease": "bump-changelog unrelease",
 		"clean": "rimraf lib out *.vsix",
 		"package": "rimraf *.vsix && vsce package",
-		"release": "bump-n-ship release --all --pause",
+		"release": "bump-n-ship release",
 		"version": "bump-changelog bump",
 		"vscode:prepublish": "npm run build",
 		"watch:src": "tsc-watch -p src --onSuccess 'npm run bundle'"
@@ -25,7 +25,7 @@
 		"@types/vscode": "1.56.0",
 		"@vscode/vsce": "3.9.2",
 		"@zokugun/bump-changelog": "0.2.0",
-		"@zokugun/bump-n-ship": "0.1.2",
+		"@zokugun/bump-n-ship": "0.3.0",
 		"tsc-watch": "7.2.1"
 	},
 	"overrides": {
