@@ -3,11 +3,11 @@
 	"scripts": {
 		"changelog:unrelease": "bump-changelog unrelease",
 		"prepack": "npm run build",
-		"release": "bump-n-ship release --all --pause",
+		"release": "bump-n-ship release",
 		"version": "bump-changelog bump"
 	},
 	"devDependencies": {
 		"@zokugun/bump-changelog": "0.2.0",
-		"@zokugun/bump-n-ship": "0.1.2"
+		"@zokugun/bump-n-ship": "0.3.0"
 	}
 }
