@@ -13,6 +13,7 @@
 		"@vitest/ui": "4.1.12",
 		"@zokugun/eslint-config-test": "0.2.0",
 		"@zokugun/fs-extra-plus": "0.8.1",
+		"@zokugun/vitest-toolkit": "0.4.1",
 		"@zokugun/xtry": "0.12.2",
 		"vitest": "4.1.12",
 		"yaml": "2.9.1"
