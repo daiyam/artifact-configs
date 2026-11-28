@@ -1,7 +1,11 @@
 import { Command } from '@zokugun/cli-utils/commander';
+import { registerSafetyHandlers } from '@zokugun/cli-utils/utils';
+
 import pkg from '../package.json' with { type: 'json' };
 import { hello } from './commands/hello.js';
 import { run } from './run.js';
+
+registerSafetyHandlers();
 
 const program = new Command();
 
