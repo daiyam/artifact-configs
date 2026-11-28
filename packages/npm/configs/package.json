@@ -8,6 +8,6 @@
 	},
 	"devDependencies": {
 		"@zokugun/bump-changelog": "0.2.0",
-		"@zokugun/bump-n-ship": "0.3.0"
+		"@zokugun/bump-n-ship": "0.3.1"
 	}
 }
