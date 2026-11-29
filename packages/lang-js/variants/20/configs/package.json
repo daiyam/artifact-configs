@@ -1,10 +1,11 @@
 {
 	"scripts": {
+		"audit": "xlint-deps audit",
 		"audit:fix": "npm audit fix --min-release-age=0",
 		"ci:lint": "zizmor .",
 		"ci:lint:fix": "zizmor . --fix=all",
 		"lint": "eslint",
-		"lint:all": "npm run lint:package && npm run lint && npm audit && npm run ci:lint",
+		"lint:all": "npm run lint:package && npm run lint && npm run audit && npm run ci:lint",
 		"lint:fix": "eslint --fix",
 		"lint:package": "fixpack || true",
 		"prepare": "husky; npm run lint:package",
@@ -22,6 +23,7 @@
 		"@zokugun/eslint-config-js": "0.2.1",
 		"@zokugun/eslint-config-md": "0.4.1",
 		"@zokugun/eslint-config-nodejs": "0.2.0",
+		"@zokugun/xlint-deps": "0.1.0",
 		"eslint": "10.13.0",
 		"fixpack": "4.0.0",
 		"husky": "9.1.7",
