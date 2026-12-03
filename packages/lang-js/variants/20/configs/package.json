@@ -23,7 +23,7 @@
 		"@zokugun/eslint-config-js": "0.2.1",
 		"@zokugun/eslint-config-md": "0.4.1",
 		"@zokugun/eslint-config-nodejs": "0.2.0",
-		"@zokugun/xlint-deps": "0.2.0",
+		"@zokugun/xlint-deps": "0.3.0",
 		"eslint": "10.16.0",
 		"fixpack": "4.0.0",
 		"husky": "9.1.7",
