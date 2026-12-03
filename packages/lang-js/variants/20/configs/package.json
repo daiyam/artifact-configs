@@ -23,25 +23,19 @@
 		"@zokugun/eslint-config-js": "0.2.1",
 		"@zokugun/eslint-config-md": "0.4.1",
 		"@zokugun/eslint-config-nodejs": "0.2.0",
-		"@zokugun/xlint-deps": "0.1.0",
-		"eslint": "10.13.0",
+		"@zokugun/xlint-deps": "0.2.0",
+		"eslint": "10.16.0",
 		"fixpack": "4.0.0",
 		"husky": "9.1.7",
 		"lint-staged": "16.4.0",
 		"taze": "19.17.2"
 	},
 	"overrides": {
-		"@eslint/config-array": {
-			"minimatch": "11.0.1"
-		},
 		"@typescript-eslint/typescript-estree": {
-			"minimatch": "11.0.1"
-		},
-		"eslint": {
-			"minimatch": "11.0.1"
+			"minimatch": "11.0.8"
 		},
 		"eslint-plugin-import-x": {
-			"minimatch": "11.0.1"
+			"minimatch": "11.0.8"
 		},
 		"micromark-extension-math": {
 			"katex": "0.18.2"
