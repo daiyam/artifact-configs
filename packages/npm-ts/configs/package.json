@@ -9,5 +9,8 @@
 	"devDependencies": {
 		"@zokugun/tsc-leda": "0.9.5",
 		"tsc-watch": "7.2.1"
+	},
+	"overrides": {
+		"cross-spawn": "7.1.1"
 	}
 }
