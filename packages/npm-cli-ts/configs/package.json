@@ -9,7 +9,7 @@
 		"clean": "rimraf dist"
 	},
 	"dependencies": {
-		"@zokugun/cli-utils": "0.4.5",
+		"@zokugun/cli-utils": "0.4.6",
 		"trash": "10.1.1"
 	}
 }
